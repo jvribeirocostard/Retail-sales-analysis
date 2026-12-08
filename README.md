@@ -36,3 +36,10 @@ Qual é a lucratividade de cada categoria de produto, e quais fatores explicam a
 3. Abra o Jupyter com `jupyter notebook`, acesse `notebooks/retail-sales.ipynb` e execute todas as células. O dataset já está na pasta `data/`.
 
 
+## Dashboard
+
+![Dashboard de Vendas e Rentabilidade](images/dashboard.png)
+
+O arquivo do Power BI está em `dashboards/Dashboard_retail_sales.pbix`.
+
+
